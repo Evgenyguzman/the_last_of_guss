@@ -1,0 +1,4 @@
+- open each worktree in a separate VS Code window
+- observe the active branch in the Source Control panel
+- edit files independently per worktree
+
